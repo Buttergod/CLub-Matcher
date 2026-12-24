@@ -164,8 +164,3 @@ Use CTRL + C to stop any processes in the terminal.
 ## Github Pages
 
 https://buttergod.github.io/CLub-Matcher/
-
-
-## I am still trying to figure out how to get more clubs added
-### A google form??
-#### Please contact me if you have any ideas
