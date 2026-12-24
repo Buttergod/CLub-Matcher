@@ -98,7 +98,7 @@ print("Here are the clubs that match your interests:")
 print(matchingClubs)
 ```
 ###### HTML Club Format
-```html
+```javascript
 
         const clubs = [{
             name: "write club name here",
