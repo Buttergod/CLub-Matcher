@@ -148,4 +148,4 @@ https://buttergod.github.io/CLub-Matcher/
 
 ## I am still trying to figure out how to get more clubs added
 ### A google form??
-#### Please contact hcps-gangraded@henricostudents.org if you have any ideas
+#### Please contact me if you have any ideas
