@@ -65,7 +65,30 @@ For the CIT Project Showcase, I will develop the “Club Matcher” website whic
                        Redirect to index.html
 ```
 
+## Planned Functionalities & Roadmap
 
+### High Priority (Important)
+* **Real Backend & Authentication (Firebase or Supabase)**
+  * **Leader & Admin Verification:** Verify club leaders and admins (similar to Instagram's verification badge) using an automated AI check or a backend checklist.
+  * **Club Verification:** Require specific criteria—such as a club sponsor and meeting days—before a club is added.
+* **Club Submission Form (Teachers & Club Leads)**
+  * Restricted to verified accounts only so club info stays accurate and trustworthy.
+* **Weighted Quiz Matching**
+  * Display match percentages so students can see how strongly a club aligns with their interests.
+* **Open Quiz, Gated Club Details**
+  * No login required to take the quiz; require login only to view detailed club information.
+
+### Nice to Have
+* **Bookmarking Clubs:** Let students save favorite clubs locally on their device.
+* **Search & Filter Bar:** Filter clubs quickly by meeting day (e.g., *"meets on Tuesdays"*) or category (e.g., *"art"*).
+* **Visual Interest Tags & Icons:** Add simple icons for categories (e.g., a paintbrush for Art).
+* **Student Feedback:** Add a *"Was this match helpful?"* thumbs-up/down prompt to improve matching.
+* **Shareable Match Results:** Allow students to share their quiz results with friends.
+
+### Low Priority (Mediocre)
+* **Light/Dark Mode Toggle**
+* **Custom Avatars**
+* **Student Reviews**
 
 # Code
 
