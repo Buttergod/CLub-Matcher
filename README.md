@@ -21,30 +21,50 @@ Proposal:
 For the CIT Project Showcase, I will develop the “Club Matcher” website which is designed to let students connect more to DRHS clubs and extracurriculars. It will take an interactive interest quiz and then generate a personalized list of top DRHS clubs. I plan to build this website independently and will attempt to finish by February 1st. Until then, I plan to get approved by Mrs. Norris, and therefore get acceptance for having my project be uploaded onto the official school platform. Once I build the website, I will refine and bug-test through multiple individuals.
 
 ### Flowchart for portals
-
-Please forgive me, I tried my best on making a textbased flowchart
-```flowchart
-
-                    < Permission check >
-                         |         |
-                       Pass       Fail
-                         |         |
-                         v         v
-                +----------------+ (Access denied;
-                | Grant only the |  no protected
-                | allowed action |  action performed)
-                +----------------+
-                         |        \
-                         v         \
-                +----------------+  \
-                | Student sees   |   +----------------+
-                | permitted data |   | Admin sees     |
-                +----------------+   | permitted data |
-                         |           +----------------+
-                         v             /
-                   (Session ends) < - /
-
+```Plaintext
+   +-----------------------+
+   |   User enters info    |
+   | (username + password) |
+   +-----------+-----------+
+               |
+     [Sign Up] or [Log In]?
+        /             \
+       v               v
++--------------+  +------------------+
+| Load "users" |  |   Load "users"   |
+| array from   |  |   array from     |
+| localStorage |  |   localStorage   |
++------+-------+  +--------+---------+
+       |                   |
+       v                   v
+ Username taken?    Match user + pass?
+   /        \         /          \
+  Yes        No      No          Yes
+  |          |       |            |
+  v          v       v            v
+[Alert]  [Push new] [Alert]  [Save user to]
+"Taken"  {u, p, r}  "Wrong"  "currentUser"
+          to array            in storage
+             |                    |
+             v                    v
+        [Save back]       [Check user's role]
+       to "users" in       /             \
+       localStorage   "student"       "admin"
+                          |               |
+                          v               v
+                    student.html     admin.html
+                          \               /
+                           v             v
+                        [User clicks Logout]
+                                 |
+                                 v
+                     localStorage.removeItem(
+                          "currentUser")
+                                 |
+                                 v
+                       Redirect to index.html
 ```
+
 
 
 # Code
