@@ -41,8 +41,8 @@ Please forgive me, I tried my best on making a textbased flowchart
                 | permitted data |   | Admin sees     |
                 +----------------+   | permitted data |
                          |           +----------------+
-                         v
-                   (Session ends)
+                         v             /
+                   (Session ends) < - /
 
 ```
 
