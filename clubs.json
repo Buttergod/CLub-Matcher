@@ -1,6 +1,43 @@
+/*
+Club tag guide:
+- name: the club's display name (string)
+- interests: an array containing any of:
+  "Technology", "Science", "Arts and creativity", "Sports and fitness",
+  "Community service", "Business and leadership", "Nature and outdoors",
+  "Academic competitions and learning", "Culture and languages",
+  "Health and wellness", "Reading and writing", "Music",
+  "Performing arts", "Engineering and robotics"
+- activities: an array containing any of:
+  "Build or solve problems", "Create or perform",
+  "Compete or stay active", "Help the community", "Learn and discuss",
+  "Research and investigate", "Lead or organize", "Volunteer for a cause",
+  "Read or write", "Perform or make music"
+- setting: one of:
+  "Collaborative team", "Independent projects", "Social and welcoming",
+  "Competitive team", "Hands-on projects", "Discussion-focused group"
+- lgbtq: true or false
+- communities: an array (can be empty) containing any of:
+  "Black", "Brazilian", "Asian", "Desi", "Hispanic or Latino", "Jewish",
+  "Pakistani", "South Asian", "Muslim", "Latin culture",
+  "French language and culture", "International cultures"
+- grades: an array containing any of:
+  "9th grade", "10th grade", "11th grade", "12th grade"
+  Use all applicable grades for a club.
+
+Example:
+{
+  "name": "My Club",
+  "interests": ["Technology", "Science"],
+  "activities": ["Build or solve problems", "Learn and discuss"],
+  "setting": "Collaborative team",
+  "lgbtq": false,
+  "communities": [],
+  "grades": ["9th grade", "10th grade", "11th grade", "12th grade"]
+}
+*/
 [
   {
-    "name": "Placeholder Club",
+    "name": "ASA (Animal Shelter Association)",
     "interests": ["Placeholder", "Placeholder", "Placeholder"],
     "activities": ["Placeholder", "Placeholder"],
     "setting": "Placeholder",
@@ -9,5 +46,312 @@
     "grades": ["9th grade", "10th grade", "11th grade", "12th grade"]
   },
 
+  {
+    "name": "Academic Quiz Bowl",
+    "interests": ["Placeholder", "Placeholder", "Placeholder"],
+    "activities": ["Placeholder", "Placeholder"],
+    "setting": "Placeholder",
+    "lgbtq": false,
+    "communities": [],
+    "grades": ["9th grade", "10th grade", "11th grade", "12th grade"]
+  },
+  {
+    "name": "Active Minds",
+    "interests": ["Placeholder", "Placeholder", "Placeholder"],
+    "activities": ["Placeholder", "Placeholder"],
+    "setting": "Placeholder",
+    "lgbtq": false,
+    "communities": [],
+    "grades": ["9th grade", "10th grade", "11th grade", "12th grade"]
+  },
 
+  {
+    "name": "Amnesty International",
+    "interests": ["Placeholder", "Placeholder", "Placeholder"],
+    "activities": ["Placeholder", "Placeholder"],
+    "setting": "Placeholder",
+    "lgbtq": false,
+    "communities": [],
+    "grades": ["9th grade", "10th grade", "11th grade", "12th grade"]
+  },
+
+  {
+    "name": "Atlantic Outreach Club",
+    "interests": ["Placeholder", "Placeholder", "Placeholder"],
+    "activities": ["Placeholder", "Placeholder"],
+    "setting": "Placeholder",
+    "lgbtq": false,
+    "communities": [],
+    "grades": ["9th grade", "10th grade", "11th grade", "12th grade"]
+  },
+
+  {
+    "name": "Art Club",
+    "interests": ["Placeholder", "Placeholder", "Placeholder"],
+    "activities": ["Placeholder", "Placeholder"],
+    "setting": "Placeholder",
+    "lgbtq": false,
+    "communities": [],
+    "grades": ["9th grade", "10th grade", "11th grade", "12th grade"]
+  },
+
+  {
+    "name": "Badminton Club",
+    "interests": ["Placeholder", "Placeholder", "Placeholder"],
+    "activities": ["Placeholder", "Placeholder"],
+    "setting": "Placeholder",
+    "lgbtq": false,
+    "communities": [],
+    "grades": ["9th grade", "10th grade", "11th grade", "12th grade"]
+  },
+
+  {
+    "name": "Baking Club",
+    "interests": ["Placeholder", "Placeholder", "Placeholder"],
+    "activities": ["Placeholder", "Placeholder"],
+    "setting": "Placeholder",
+    "lgbtq": false,
+    "communities": [],
+    "grades": ["9th grade", "10th grade", "11th grade", "12th grade"]
+  },
+
+  {
+    "name": "Basketball Pep Band",
+    "interests": ["Placeholder", "Placeholder", "Placeholder"],
+    "activities": ["Placeholder", "Placeholder"],
+    "setting": "Placeholder",
+    "lgbtq": false,
+    "communities": [],
+    "grades": ["9th grade", "10th grade", "11th grade", "12th grade"]
+  },
+
+  {
+    "name": "Better2Gether RVA",
+    "interests": ["Placeholder", "Placeholder", "Placeholder"],
+    "activities": ["Placeholder", "Placeholder"],
+    "setting": "Placeholder",
+    "lgbtq": false,
+    "communities": [],
+    "grades": ["9th grade", "10th grade", "11th grade", "12th grade"]
+  },
+
+  {
+    "name": "Black Student Union (BSU)",
+    "interests": ["Placeholder", "Placeholder", "Placeholder"],
+    "activities": ["Placeholder", "Placeholder"],
+    "setting": "Placeholder",
+    "lgbtq": false,
+    "communities": [],
+    "grades": ["9th grade", "10th grade", "11th grade", "12th grade"]
+  },
+
+  {
+    "name": "Book Club",
+    "interests": ["Placeholder", "Placeholder", "Placeholder"],
+    "activities": ["Placeholder", "Placeholder"],
+    "setting": "Placeholder",
+    "lgbtq": false,
+    "communities": [],
+    "grades": ["9th grade", "10th grade", "11th grade", "12th grade"]
+  },
+
+  {
+    "name": "Brazilian Student Union (BSU)",
+    "interests": ["Placeholder", "Placeholder", "Placeholder"],
+    "activities": ["Placeholder", "Placeholder"],
+    "setting": "Placeholder",
+    "lgbtq": false,
+    "communities": [],
+    "grades": ["9th grade", "10th grade", "11th grade", "12th grade"]
+  },
+
+  {
+    "name": "Bread Club",
+    "interests": ["Placeholder", "Placeholder", "Placeholder"],
+    "activities": ["Placeholder", "Placeholder"],
+    "setting": "Placeholder",
+    "lgbtq": false,
+    "communities": [],
+    "grades": ["9th grade", "10th grade", "11th grade", "12th grade"]
+  },
+
+  {
+    "name": "Cards for Kids",
+    "interests": ["Placeholder", "Placeholder", "Placeholder"],
+    "activities": ["Placeholder", "Placeholder"],
+    "setting": "Placeholder",
+    "lgbtq": false,
+    "communities": [],
+    "grades": ["9th grade", "10th grade", "11th grade", "12th grade"]
+  },
+
+  {
+    "name": "Chinese Student Association (CSA)",
+    "interests": ["Placeholder", "Placeholder", "Placeholder"],
+    "activities": ["Placeholder", "Placeholder"],
+    "setting": "Placeholder",
+    "lgbtq": false,
+    "communities": [],
+    "grades": ["9th grade", "10th grade", "11th grade", "12th grade"]
+  },
+
+  {
+    "name": "Circle Of Friends",
+    "interests": ["Placeholder", "Placeholder", "Placeholder"],
+    "activities": ["Placeholder", "Placeholder"],
+    "setting": "Placeholder",
+    "lgbtq": false,
+    "communities": [],
+    "grades": ["9th grade", "10th grade", "11th grade", "12th grade"]
+  },
+
+  {
+    "name": "Color Guard",
+    "interests": ["Placeholder", "Placeholder", "Placeholder"],
+    "activities": ["Placeholder", "Placeholder"],
+    "setting": "Placeholder",
+    "lgbtq": false,
+    "communities": [],
+    "grades": ["9th grade", "10th grade", "11th grade", "12th grade"]
+  },
+
+  {
+    "name": "Cancer Awareness Club (CAC)",
+    "interests": ["Placeholder", "Placeholder", "Placeholder"],
+    "activities": ["Placeholder", "Placeholder"],
+    "setting": "Placeholder",
+    "lgbtq": false,
+    "communities": [],
+    "grades": ["9th grade", "10th grade", "11th grade", "12th grade"]
+  },
+
+  {
+    "name": "Chess Club",
+    "interests": ["Placeholder", "Placeholder", "Placeholder"],
+    "activities": ["Placeholder", "Placeholder"],
+    "setting": "Placeholder",
+    "lgbtq": false,
+    "communities": [],
+    "grades": ["9th grade", "10th grade", "11th grade", "12th grade"]
+  },
+
+  {
+    "name": "Computer Club",
+    "interests": ["Placeholder", "Placeholder", "Placeholder"],
+    "activities": ["Placeholder", "Placeholder"],
+    "setting": "Placeholder",
+    "lgbtq": false,
+    "communities": [],
+    "grades": ["9th grade", "10th grade", "11th grade", "12th grade"]
+  },
+
+  {
+    "name": "Computer Science Honor Society",
+    "interests": ["Placeholder", "Placeholder", "Placeholder"],
+    "activities": ["Placeholder", "Placeholder"],
+    "setting": "Placeholder",
+    "lgbtq": false,
+    "communities": [],
+    "grades": ["9th grade", "10th grade", "11th grade", "12th grade"]
+  },
+
+  {
+    "name": "Connect Me",
+    "interests": ["Placeholder", "Placeholder", "Placeholder"],
+    "activities": ["Placeholder", "Placeholder"],
+    "setting": "Placeholder",
+    "lgbtq": false,
+    "communities": [],
+    "grades": ["9th grade", "10th grade", "11th grade", "12th grade"]
+  },
+
+  {
+    "name": "Creative Writing Club",
+    "interests": ["Placeholder", "Placeholder", "Placeholder"],
+    "activities": ["Placeholder", "Placeholder"],
+    "setting": "Placeholder",
+    "lgbtq": false,
+    "communities": [],
+    "grades": ["9th grade", "10th grade", "11th grade", "12th grade"]
+  },
+
+  {
+    "name": "Debate Club",
+    "interests": ["Placeholder", "Placeholder", "Placeholder"],
+    "activities": ["Placeholder", "Placeholder"],
+    "setting": "Placeholder",
+    "lgbtq": false,
+    "communities": [],
+    "grades": ["9th grade", "10th grade", "11th grade", "12th grade"]
+  },
+
+  {
+    "name": "DECA",
+    "interests": ["Placeholder", "Placeholder", "Placeholder"],
+    "activities": ["Placeholder", "Placeholder"],
+    "setting": "Placeholder",
+    "lgbtq": false,
+    "communities": [],
+    "grades": ["9th grade", "10th grade", "11th grade", "12th grade"]
+  },
+
+  {
+    "name": "Desi Dance Club",
+    "interests": ["Placeholder", "Placeholder", "Placeholder"],
+    "activities": ["Placeholder", "Placeholder"],
+    "setting": "Placeholder",
+    "lgbtq": false,
+    "communities": [],
+    "grades": ["9th grade", "10th grade", "11th grade", "12th grade"]
+  },
+
+  {
+    "name": "Desi Student Association (DSA)",
+    "interests": ["Placeholder", "Placeholder", "Placeholder"],
+    "activities": ["Placeholder", "Placeholder"],
+    "setting": "Placeholder",
+    "lgbtq": false,
+    "communities": [],
+    "grades": ["9th grade", "10th grade", "11th grade", "12th grade"]
+  },
+
+  {
+    "name": "Drama Club",
+    "interests": ["Placeholder", "Placeholder", "Placeholder"],
+    "activities": ["Placeholder", "Placeholder"],
+    "setting": "Placeholder",
+    "lgbtq": false,
+    "communities": [],
+    "grades": ["9th grade", "10th grade", "11th grade", "12th grade"]
+  },
+
+  {
+    "name": "Eco Bloom Project",
+    "interests": ["Placeholder", "Placeholder", "Placeholder"],
+    "activities": ["Placeholder", "Placeholder"],
+    "setting": "Placeholder",
+    "lgbtq": false,
+    "communities": [],
+    "grades": ["9th grade", "10th grade", "11th grade", "12th grade"]
+  },
+
+  {
+    "name": "Endangered Species Club",
+    "interests": ["Placeholder", "Placeholder", "Placeholder"],
+    "activities": ["Placeholder", "Placeholder"],
+    "setting": "Placeholder",
+    "lgbtq": false,
+    "communities": [],
+    "grades": ["9th grade", "10th grade", "11th grade", "12th grade"]
+  },
+
+  {
+    "name": "Educators Rising",
+    "interests": ["Placeholder", "Placeholder", "Placeholder"],
+    "activities": ["Placeholder", "Placeholder"],
+    "setting": "Placeholder",
+    "lgbtq": false,
+    "communities": [],
+    "grades": ["9th grade", "10th grade", "11th grade", "12th grade"]
+  }
 ]

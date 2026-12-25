@@ -4,7 +4,9 @@ async function loadClubs() {
   try {
     const response = await fetch('./clubs.json');
     if (!response.ok) throw new Error('Failed to load clubs.json');
-    clubs = await response.json();
+    const jsonText = await response.text();
+    const jsonWithoutHeaderComment = jsonText.replace(/^\s*\/\*[\s\S]*?\*\//, '');
+    clubs = JSON.parse(jsonWithoutHeaderComment);
   } catch (error) {
     console.error(error);
     document.getElementById('results').innerHTML =
