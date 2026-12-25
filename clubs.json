@@ -1,110 +1,13 @@
 [
   {
-    "name": "Robotics Club",
-    "interests": ["Engineering and robotics", "Technology", "Science"],
-    "activities": ["Build or solve problems", "Compete or stay active"],
-    "setting": "Hands-on projects",
+    "name": "Placeholder Club",
+    "interests": ["Placeholder", "Placeholder", "Placeholder"],
+    "activities": ["Placeholder", "Placeholder"],
+    "setting": "Placeholder",
     "lgbtq": false,
     "communities": [],
     "grades": ["9th grade", "10th grade", "11th grade", "12th grade"]
   },
-  {
-    "name": "Computer Science Club",
-    "interests": ["Technology", "Engineering and robotics", "Academic competitions and learning"],
-    "activities": ["Build or solve problems", "Learn and discuss"],
-    "setting": "Collaborative team",
-    "lgbtq": false,
-    "communities": [],
-    "grades": ["9th grade", "10th grade", "11th grade", "12th grade"]
-  },
-  {
-    "name": "DECA",
-    "interests": ["Business and leadership", "Academic competitions and learning"],
-    "activities": ["Compete or stay active", "Lead or organize"],
-    "setting": "Competitive team",
-    "lgbtq": false,
-    "communities": [],
-    "grades": ["9th grade", "10th grade", "11th grade", "12th grade"]
-  },
-  {
-    "name": "GSA (Gender-Sexuality Alliance)",
-    "interests": ["Community service", "Health and wellness"],
-    "activities": ["Help the community", "Learn and discuss"],
-    "setting": "Social and welcoming",
-    "lgbtq": true,
-    "communities": [],
-    "grades": ["9th grade", "10th grade", "11th grade", "12th grade"]
-  },
-  {
-    "name": "Key Club",
-    "interests": ["Community service", "Business and leadership"],
-    "activities": ["Help the community", "Volunteer for a cause"],
-    "setting": "Collaborative team",
-    "lgbtq": false,
-    "communities": [],
-    "grades": ["9th grade", "10th grade", "11th grade", "12th grade"]
-  },
-  {
-    "name": "Art Club",
-    "interests": ["Arts and creativity"],
-    "activities": ["Create or perform"],
-    "setting": "Independent projects",
-    "lgbtq": false,
-    "communities": [],
-    "grades": ["9th grade", "10th grade", "11th grade", "12th grade"]
-  },
-  {
-    "name": "Drama Club",
-    "interests": ["Performing arts", "Arts and creativity"],
-    "activities": ["Create or perform", "Perform or make music"],
-    "setting": "Collaborative team",
-    "lgbtq": false,
-    "communities": [],
-    "grades": ["9th grade", "10th grade", "11th grade", "12th grade"]
-  },
-  {
-    "name": "Black Student Union",
-    "interests": ["Culture and languages", "Community service"],
-    "activities": ["Learn and discuss", "Help the community"],
-    "setting": "Social and welcoming",
-    "lgbtq": false,
-    "communities": ["Black"],
-    "grades": ["9th grade", "10th grade", "11th grade", "12th grade"]
-  },
-  {
-    "name": "French Club",
-    "interests": ["Culture and languages"],
-    "activities": ["Learn and discuss"],
-    "setting": "Social and welcoming",
-    "lgbtq": false,
-    "communities": ["French language and culture", "International cultures"],
-    "grades": ["9th grade", "10th grade", "11th grade", "12th grade"]
-  },
-  {
-    "name": "Outdoor Club",
-    "interests": ["Nature and outdoors", "Sports and fitness", "Health and wellness"],
-    "activities": ["Compete or stay active", "Volunteer for a cause"],
-    "setting": "Social and welcoming",
-    "lgbtq": false,
-    "communities": [],
-    "grades": ["9th grade", "10th grade", "11th grade", "12th grade"]
-  },
-  {
-    "name": "Creative Writing Club",
-    "interests": ["Reading and writing", "Arts and creativity"],
-    "activities": ["Read or write", "Create or perform"],
-    "setting": "Discussion-focused group",
-    "lgbtq": false,
-    "communities": [],
-    "grades": ["9th grade", "10th grade", "11th grade", "12th grade"]
-  },
-  {
-    "name": "Science Olympiad",
-    "interests": ["Science", "Academic competitions and learning", "Engineering and robotics"],
-    "activities": ["Research and investigate", "Compete or stay active"],
-    "setting": "Competitive team",
-    "lgbtq": false,
-    "communities": [],
-    "grades": ["9th grade", "10th grade", "11th grade", "12th grade"]
-  }
+
+
 ]
