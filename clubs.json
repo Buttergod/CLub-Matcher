@@ -1,190 +1,77 @@
-/*
-Club tag guide:
-- name: the club's display name (string)
-- interests: an array containing any of:
-  "Technology", "Science", "Arts and creativity", "Sports and fitness",
-  "Community service", "Business and leadership", "Nature and outdoors",
-  "Academic competitions and learning", "Culture and languages",
-  "Health and wellness", "Reading and writing", "Music",
-  "Performing arts", "Engineering and robotics"
-- activities: an array containing any of:
-  "Build or solve problems", "Create or perform",
-  "Compete or stay active", "Help the community", "Learn and discuss",
-  "Research and investigate", "Lead or organize", "Volunteer for a cause",
-  "Read or write", "Perform or make music"
-- setting: one of:
-  "Collaborative team", "Independent projects", "Social and welcoming",
-  "Competitive team", "Hands-on projects", "Discussion-focused group"
-- lgbtq: true or false
-- communities: an array (can be empty) containing any of:
-  "Black", "Brazilian", "Asian", "Desi", "Hispanic or Latino", "Jewish",
-  "Pakistani", "South Asian", "Muslim", "Latin culture",
-  "French language and culture", "International cultures"
-- grades: an array containing any of:
-  "9th grade", "10th grade", "11th grade", "12th grade"
-  Use all applicable grades for a club.
-
-Example:
-{
-  "name": "My Club",
-  "interests": ["Technology", "Science"],
-  "activities": ["Build or solve problems", "Learn and discuss"],
-  "setting": "Collaborative team",
-  "lgbtq": false,
-  "communities": [],
-  "grades": ["9th grade", "10th grade", "11th grade", "12th grade"]
-}
-*/
 [
   {
     "name": "ASA (Animal Shelter Association)",
-    "interests": ["Placeholder", "Placeholder", "Placeholder"],
-    "activities": ["Placeholder", "Placeholder"],
-    "setting": "Placeholder",
+    "interests": ["Nature and outdoors", "Community service", "Science"],
+    "activities": ["Help the community", "Volunteer for a cause"],
+    "setting": "Hands-on projects",
     "lgbtq": false,
-    "communities": [],
+    "communities": ["Animal welfare"],
     "grades": ["9th grade", "10th grade", "11th grade", "12th grade"]
   },
-
   {
     "name": "Academic Quiz Bowl",
-    "interests": ["Placeholder", "Placeholder", "Placeholder"],
-    "activities": ["Placeholder", "Placeholder"],
-    "setting": "Placeholder",
+    "interests": ["Academic competitions and learning", "Science", "Reading and writing"],
+    "activities": ["Compete or stay active", "Learn and discuss"],
+    "setting": "Competitive team",
     "lgbtq": false,
-    "communities": [],
+    "communities": ["Academic competition"],
     "grades": ["9th grade", "10th grade", "11th grade", "12th grade"]
   },
   {
     "name": "Active Minds",
-    "interests": ["Placeholder", "Placeholder", "Placeholder"],
-    "activities": ["Placeholder", "Placeholder"],
-    "setting": "Placeholder",
+    "interests": ["Health and wellness", "Community service", "Science"],
+    "activities": ["Learn and discuss", "Help the community"],
+    "setting": "Discussion-focused group",
     "lgbtq": false,
-    "communities": [],
+    "communities": ["Mental health awareness"],
     "grades": ["9th grade", "10th grade", "11th grade", "12th grade"]
   },
-
   {
     "name": "Amnesty International",
-    "interests": ["Placeholder", "Placeholder", "Placeholder"],
-    "activities": ["Placeholder", "Placeholder"],
-    "setting": "Placeholder",
+    "interests": ["Community service", "Culture and languages", "Business and leadership"],
+    "activities": ["Volunteer for a cause", "Lead or organize"],
+    "setting": "Collaborative team",
     "lgbtq": false,
-    "communities": [],
+    "communities": ["Human rights advocates"],
     "grades": ["9th grade", "10th grade", "11th grade", "12th grade"]
   },
 
   {
-    "name": "Atlantic Outreach Club",
-    "interests": ["Placeholder", "Placeholder", "Placeholder"],
-    "activities": ["Placeholder", "Placeholder"],
-    "setting": "Placeholder",
+    "name": "Band",
+    "interests": ["Music", "Performing arts", "Sports and fitness"],
+    "activities": ["Perform or make music", "Create or perform"],
+    "setting": "Collaborative team",
     "lgbtq": false,
-    "communities": [],
+    "communities": ["Music and marching arts"],
     "grades": ["9th grade", "10th grade", "11th grade", "12th grade"]
   },
-
-  {
-    "name": "Art Club",
-    "interests": ["Placeholder", "Placeholder", "Placeholder"],
-    "activities": ["Placeholder", "Placeholder"],
-    "setting": "Placeholder",
-    "lgbtq": false,
-    "communities": [],
-    "grades": ["9th grade", "10th grade", "11th grade", "12th grade"]
-  },
-
-  {
-    "name": "Badminton Club",
-    "interests": ["Placeholder", "Placeholder", "Placeholder"],
-    "activities": ["Placeholder", "Placeholder"],
-    "setting": "Placeholder",
-    "lgbtq": false,
-    "communities": [],
-    "grades": ["9th grade", "10th grade", "11th grade", "12th grade"]
-  },
-
-  {
-    "name": "Baking Club",
-    "interests": ["Placeholder", "Placeholder", "Placeholder"],
-    "activities": ["Placeholder", "Placeholder"],
-    "setting": "Placeholder",
-    "lgbtq": false,
-    "communities": [],
-    "grades": ["9th grade", "10th grade", "11th grade", "12th grade"]
-  },
-
-  {
-    "name": "Basketball Pep Band",
-    "interests": ["Placeholder", "Placeholder", "Placeholder"],
-    "activities": ["Placeholder", "Placeholder"],
-    "setting": "Placeholder",
-    "lgbtq": false,
-    "communities": [],
-    "grades": ["9th grade", "10th grade", "11th grade", "12th grade"]
-  },
-
-  {
-    "name": "Better2Gether RVA",
-    "interests": ["Placeholder", "Placeholder", "Placeholder"],
-    "activities": ["Placeholder", "Placeholder"],
-    "setting": "Placeholder",
-    "lgbtq": false,
-    "communities": [],
-    "grades": ["9th grade", "10th grade", "11th grade", "12th grade"]
-  },
-
   {
     "name": "Black Student Union (BSU)",
-    "interests": ["Placeholder", "Placeholder", "Placeholder"],
-    "activities": ["Placeholder", "Placeholder"],
-    "setting": "Placeholder",
+    "interests": ["Culture and languages", "Community service", "Social and welcoming"],
+    "activities": ["Learn and discuss", "Lead or organize"],
+    "setting": "Social and welcoming",
     "lgbtq": false,
-    "communities": [],
+    "communities": ["Black students and allies"],
     "grades": ["9th grade", "10th grade", "11th grade", "12th grade"]
   },
-
   {
-    "name": "Book Club",
-    "interests": ["Placeholder", "Placeholder", "Placeholder"],
-    "activities": ["Placeholder", "Placeholder"],
-    "setting": "Placeholder",
+    "name": "Best Buddies",
+    "interests": ["Community service", "Social and welcoming", "Health and wellness"],
+    "activities": ["Volunteer for a cause", "Help the community"],
+    "setting": "Social and welcoming",
     "lgbtq": false,
-    "communities": [],
+    "communities": ["Students of varying abilities"],
     "grades": ["9th grade", "10th grade", "11th grade", "12th grade"]
   },
-
   {
-    "name": "Brazilian Student Union (BSU)",
-    "interests": ["Placeholder", "Placeholder", "Placeholder"],
-    "activities": ["Placeholder", "Placeholder"],
-    "setting": "Placeholder",
+    "name": "Art Club",
+    "interests": ["Arts and creativity", "Reading and writing", "Culture and languages"],
+    "activities": ["Create or perform", "Hands-on projects"],
+    "setting": "Independent projects",
     "lgbtq": false,
-    "communities": [],
+    "communities": ["Visual artists"],
     "grades": ["9th grade", "10th grade", "11th grade", "12th grade"]
   },
-
-  {
-    "name": "Bread Club",
-    "interests": ["Placeholder", "Placeholder", "Placeholder"],
-    "activities": ["Placeholder", "Placeholder"],
-    "setting": "Placeholder",
-    "lgbtq": false,
-    "communities": [],
-    "grades": ["9th grade", "10th grade", "11th grade", "12th grade"]
-  },
-
-  {
-    "name": "Cards for Kids",
-    "interests": ["Placeholder", "Placeholder", "Placeholder"],
-    "activities": ["Placeholder", "Placeholder"],
-    "setting": "Placeholder",
-    "lgbtq": false,
-    "communities": [],
-    "grades": ["9th grade", "10th grade", "11th grade", "12th grade"]
-  },
-
   {
     "name": "Chinese Student Association (CSA)",
     "interests": ["Placeholder", "Placeholder", "Placeholder"],
@@ -194,7 +81,6 @@ Example:
     "communities": [],
     "grades": ["9th grade", "10th grade", "11th grade", "12th grade"]
   },
-
   {
     "name": "Circle Of Friends",
     "interests": ["Placeholder", "Placeholder", "Placeholder"],
@@ -204,7 +90,6 @@ Example:
     "communities": [],
     "grades": ["9th grade", "10th grade", "11th grade", "12th grade"]
   },
-
   {
     "name": "Color Guard",
     "interests": ["Placeholder", "Placeholder", "Placeholder"],
@@ -214,144 +99,130 @@ Example:
     "communities": [],
     "grades": ["9th grade", "10th grade", "11th grade", "12th grade"]
   },
-
   {
     "name": "Cancer Awareness Club (CAC)",
-    "interests": ["Placeholder", "Placeholder", "Placeholder"],
-    "activities": ["Placeholder", "Placeholder"],
-    "setting": "Placeholder",
+    "interests": ["Health and wellness", "Community service", "Science"],
+    "activities": ["Learn and discuss", "Help the community"],
+    "setting": "Discussion-focused group",
     "lgbtq": false,
-    "communities": [],
+    "communities": ["Cancer awareness and prevention"],
     "grades": ["9th grade", "10th grade", "11th grade", "12th grade"]
   },
-
   {
     "name": "Chess Club",
-    "interests": ["Placeholder", "Placeholder", "Placeholder"],
-    "activities": ["Placeholder", "Placeholder"],
-    "setting": "Placeholder",
+    "interests": ["Academic competitions and learning", "Games and strategy", "Social and welcoming"],
+    "activities": ["Compete or stay active", "Learn and discuss"],
+    "setting": "Collaborative team",
     "lgbtq": false,
-    "communities": [],
+    "communities": ["Chess players"],
     "grades": ["9th grade", "10th grade", "11th grade", "12th grade"]
   },
-
   {
     "name": "Computer Club",
-    "interests": ["Placeholder", "Placeholder", "Placeholder"],
-    "activities": ["Placeholder", "Placeholder"],
-    "setting": "Placeholder",
+    "interests": ["Technology", "Science", "Academic competitions and learning"],
+    "activities": ["Hands-on projects", "Learn and discuss"],
+    "setting": "Independent projects",
     "lgbtq": false,
-    "communities": [],
+    "communities": ["Technology enthusiasts"],
     "grades": ["9th grade", "10th grade", "11th grade", "12th grade"]
   },
-
   {
     "name": "Computer Science Honor Society",
-    "interests": ["Placeholder", "Placeholder", "Placeholder"],
-    "activities": ["Placeholder", "Placeholder"],
-    "setting": "Placeholder",
+    "interests": ["Technology", "Science", "Academic competitions and learning"],
+    "activities": ["Compete or stay active", "Hands-on projects"],
+    "setting": "Competitive team",
     "lgbtq": false,
-    "communities": [],
+    "communities": ["Computer science students"],
     "grades": ["9th grade", "10th grade", "11th grade", "12th grade"]
   },
-
   {
     "name": "Connect Me",
-    "interests": ["Placeholder", "Placeholder", "Placeholder"],
-    "activities": ["Placeholder", "Placeholder"],
-    "setting": "Placeholder",
+    "interests": ["Community service", "Social and welcoming", "Health and wellness"],
+    "activities": ["Volunteer for a cause", "Help the community"],
+    "setting": "Social and welcoming",
     "lgbtq": false,
-    "communities": [],
+    "communities": ["Students seeking peer connection"],
     "grades": ["9th grade", "10th grade", "11th grade", "12th grade"]
   },
-
   {
     "name": "Creative Writing Club",
-    "interests": ["Placeholder", "Placeholder", "Placeholder"],
-    "activities": ["Placeholder", "Placeholder"],
-    "setting": "Placeholder",
+    "interests": ["Reading and writing", "Arts and creativity", "Culture and languages"],
+    "activities": ["Create or perform", "Learn and discuss"],
+    "setting": "Independent projects",
     "lgbtq": false,
-    "communities": [],
+    "communities": ["Writers"],
     "grades": ["9th grade", "10th grade", "11th grade", "12th grade"]
   },
-
   {
     "name": "Debate Club",
-    "interests": ["Placeholder", "Placeholder", "Placeholder"],
-    "activities": ["Placeholder", "Placeholder"],
-    "setting": "Placeholder",
+    "interests": ["Academic competitions and learning", "Public speaking", "Reading and writing"],
+    "activities": ["Compete or stay active", "Learn and discuss"],
+    "setting": "Competitive team",
     "lgbtq": false,
-    "communities": [],
+    "communities": ["Debaters"],
     "grades": ["9th grade", "10th grade", "11th grade", "12th grade"]
   },
-
   {
     "name": "DECA",
-    "interests": ["Placeholder", "Placeholder", "Placeholder"],
-    "activities": ["Placeholder", "Placeholder"],
-    "setting": "Placeholder",
+    "interests": ["Business and leadership", "Academic competitions and learning", "Community service"],
+    "activities": ["Compete or stay active", "Lead or organize"],
+    "setting": "Competitive team",
     "lgbtq": false,
-    "communities": [],
+    "communities": ["Future business leaders"],
     "grades": ["9th grade", "10th grade", "11th grade", "12th grade"]
   },
-
   {
     "name": "Desi Dance Club",
-    "interests": ["Placeholder", "Placeholder", "Placeholder"],
-    "activities": ["Placeholder", "Placeholder"],
-    "setting": "Placeholder",
+    "interests": ["Performing arts", "Culture and languages", "Arts and creativity"],
+    "activities": ["Perform or make music", "Create or perform"],
+    "setting": "Collaborative team",
     "lgbtq": false,
-    "communities": [],
+    "communities": ["South Asian students and dancers"],
     "grades": ["9th grade", "10th grade", "11th grade", "12th grade"]
   },
-
   {
     "name": "Desi Student Association (DSA)",
-    "interests": ["Placeholder", "Placeholder", "Placeholder"],
-    "activities": ["Placeholder", "Placeholder"],
-    "setting": "Placeholder",
+    "interests": ["Culture and languages", "Community service", "Social and welcoming"],
+    "activities": ["Learn and discuss", "Lead or organize"],
+    "setting": "Social and welcoming",
     "lgbtq": false,
-    "communities": [],
+    "communities": ["South Asian students and allies"],
     "grades": ["9th grade", "10th grade", "11th grade", "12th grade"]
   },
-
   {
     "name": "Drama Club",
-    "interests": ["Placeholder", "Placeholder", "Placeholder"],
-    "activities": ["Placeholder", "Placeholder"],
-    "setting": "Placeholder",
+    "interests": ["Performing arts", "Arts and creativity", "Reading and writing"],
+    "activities": ["Create or perform", "Perform or make music"],
+    "setting": "Collaborative team",
     "lgbtq": false,
-    "communities": [],
+    "communities": ["Actors and theater students"],
     "grades": ["9th grade", "10th grade", "11th grade", "12th grade"]
   },
-
   {
     "name": "Eco Bloom Project",
-    "interests": ["Placeholder", "Placeholder", "Placeholder"],
-    "activities": ["Placeholder", "Placeholder"],
-    "setting": "Placeholder",
+    "interests": ["Nature and outdoors", "Science", "Community service"],
+    "activities": ["Hands-on projects", "Help the community"],
+    "setting": "Hands-on projects",
     "lgbtq": false,
-    "communities": [],
+    "communities": ["Environmental stewardship"],
     "grades": ["9th grade", "10th grade", "11th grade", "12th grade"]
   },
-
   {
     "name": "Endangered Species Club",
-    "interests": ["Placeholder", "Placeholder", "Placeholder"],
-    "activities": ["Placeholder", "Placeholder"],
-    "setting": "Placeholder",
+    "interests": ["Nature and outdoors", "Science", "Community service"],
+    "activities": ["Learn and discuss", "Volunteer for a cause"],
+    "setting": "Discussion-focused group",
     "lgbtq": false,
-    "communities": [],
+    "communities": ["Wildlife conservation"],
     "grades": ["9th grade", "10th grade", "11th grade", "12th grade"]
   },
-
   {
     "name": "Educators Rising",
-    "interests": ["Placeholder", "Placeholder", "Placeholder"],
-    "activities": ["Placeholder", "Placeholder"],
-    "setting": "Placeholder",
+    "interests": ["Education", "Community service", "Academic competitions and learning"],
+    "activities": ["Learn and discuss", "Help the community"],
+    "setting": "Collaborative team",
     "lgbtq": false,
-    "communities": [],
+    "communities": ["Future educators"],
     "grades": ["9th grade", "10th grade", "11th grade", "12th grade"]
   }
 ]
