@@ -28,7 +28,7 @@
   <script>
     const currentUser = localStorage.getItem("loggedInUser");
     if (currentUser) {
-      showWelcome(currentUser);
+      window.location.replace("index.html");
     }
 
     function signUp() {
@@ -47,7 +47,8 @@
       }
 
       localStorage.setItem("user_" + user, pass);
-      msg.textContent = "Account created! You can log in now.";
+      localStorage.setItem("loggedInUser", user);
+      window.location.replace("index.html");
     }
 
     function login() {
@@ -59,7 +60,7 @@
 
       if (savedPass && savedPass === pass) {
         localStorage.setItem("loggedInUser", user);
-        showWelcome(user);
+        window.location.replace("index.html");
       } else {
         msg.textContent = "Wrong username or password.";
       }
