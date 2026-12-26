@@ -12,8 +12,8 @@
 <body>
   <div id="auth-box">
     <h2>Login or Sign Up</h2>
-    <input type="text" id="username" placeholder="Username" />
-    <input type="password" id="password" placeholder="Password" />
+    <input type="text" id="username" placeholder="Username (at least 3 characters)" minlength="3" required />
+    <input type="password" id="password" placeholder="Password (at least 8 characters)" minlength="8" required />
     <button onclick="signUp()">Sign Up</button>
     <button onclick="login()">Log In</button>
     <p id="message"></p>
@@ -38,6 +38,11 @@
 
       if (!user || !pass) {
         msg.textContent = "Please enter a username and password.";
+        return;
+      }
+
+      if (user.length < 3 || pass.length < 8) {
+        msg.textContent = "Username must be at least 3 characters and password at least 8 characters.";
         return;
       }
 
