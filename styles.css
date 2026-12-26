@@ -170,3 +170,62 @@ button:active {
     width: 100%;
   }
 }
+
+.feedback {
+  display: flex;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+}
+
+.feedback-btn {
+    flex: 0 0 52px;
+    width: 52px;
+    height: 52px;
+    min-width: 52px;
+    padding: 0;
+    border: 1px solid #ddd;
+    background: #fff;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.25s ease;
+}
+.feedback-btn:hover {
+    background: #f5f5f5;
+    transform: scale(1.08);
+}
+
+.feedback-btn.sparkle {
+    animation: sparkle 0.6s ease;
+}
+
+@keyframes sparkle {
+    0% {
+        transform: scale(0.4) rotate(-20deg);
+        opacity: 0;
+    }
+    35% {
+        transform: scale(1.4) rotate(10deg);
+        opacity: 1;
+    }
+    65% {
+        transform: scale(1) rotate(-5deg);
+    }
+    100% {
+        transform: scale(1) rotate(0deg);
+    }
+}
+.thumbs-up.active {
+    background: #e8f5e9;
+    border-color: #4caf50;
+}
+.thumbs-down.active {
+    background: #ffebee;
+    border-color: #f44336;
+}
+
+/* Thank you Avinesh Kumar from Medium for the inspiration for this feedback button! */

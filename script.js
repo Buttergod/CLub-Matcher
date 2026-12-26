@@ -105,3 +105,30 @@ document.getElementById('browse-btn').addEventListener('click', () => {
   displayClubs(clubs);
 });
 
+const thumbsUp = document.getElementById('thumbsUp');
+const thumbsDown = document.getElementById('thumbsDown');
+
+function setFeedback(selectedButton, otherButton) {
+  const isAlreadySelected = selectedButton.classList.contains('active');
+
+  selectedButton.classList.toggle('active', !isAlreadySelected);
+  selectedButton.setAttribute('aria-pressed', String(!isAlreadySelected));
+  otherButton.classList.remove('active');
+  otherButton.setAttribute('aria-pressed', 'false');
+
+  if (!isAlreadySelected) {
+    selectedButton.classList.remove('sparkle');
+    void selectedButton.offsetWidth;
+    selectedButton.classList.add('sparkle');
+  } else {
+    selectedButton.classList.remove('sparkle');
+  }
+}
+
+thumbsUp.addEventListener('click', () => {
+  setFeedback(thumbsUp, thumbsDown);
+});
+
+thumbsDown.addEventListener('click', () => {
+  setFeedback(thumbsDown, thumbsUp);
+});

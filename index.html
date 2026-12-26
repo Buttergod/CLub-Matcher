@@ -13,7 +13,7 @@
     <div class="container">
         <h1>Welcome to ClubMatcher!</h1>
         <p>Check out your club at: <a href="https://docs.google.com/spreadsheets/d/1wrNmQpDBZMarfah7XkIsK_n-VAV0Rm66Eb9pWYqpUf8/edit?gid=293329948#gid=293329948" target="_blank">Deep Run Clubs!</a></p>
-
+        <p>For best results, please fill out all fields!</p>
         <div class="form-group">
             <label for="interest">What is your main interest?</label>
             <select id="interest">
@@ -110,9 +110,27 @@
 
         <h2>Here are the clubs that match your interests:</h2>
         <div id="results"></div>
+
+        <div class="feedback" role="group" aria-label="Was this result helpful?">
+            <button
+                id="thumbsUp"
+                type="button"
+                class="feedback-btn thumbs-up"
+                aria-label="Thumbs up"
+                aria-pressed="false">
+                👍🏻
+            </button>
+            <button
+                id="thumbsDown"
+                type="button"
+                class="feedback-btn thumbs-down"
+                aria-label="Thumbs down"
+                aria-pressed="false">
+                👎🏻
+            </button>
+        </div>
     </div>
 
     <script src="script.js"></script>
 </body>
-
 </html>
