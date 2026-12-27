@@ -157,6 +157,23 @@ button:active {
   margin-bottom: 0.35rem;
 }
 
+.club-details {
+  margin-top: 0.75rem;
+  border-top: 1px solid #e2e8f0;
+  padding-top: 0.6rem;
+}
+
+.club-details summary {
+  color: #1d4ed8;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.club-details summary:focus-visible {
+  outline: 2px solid #2563eb;
+  outline-offset: 3px;
+}
+
 .club-card p {
   font-size: 0.95rem;
   color: #475569;
