@@ -1,1 +1,16 @@
-<!--Currently Nothing here... still experimenting -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ClubMatcher Student</title>
+  <script src="auth.js"></script>
+  <script>
+    ClubAuth.requireAuthentication();
+  </script>
+</head>
+<body>
+  <h1>Student</h1>
+  <button type="button" onclick="ClubAuth.logout()">Log out</button>
+</body>
+</html>

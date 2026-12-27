@@ -17,8 +17,7 @@ async function loadClubs() {
 loadClubs();
 
 document.getElementById('logout-btn').addEventListener('click', () => {
-  localStorage.removeItem('loggedInUser');
-  window.location.replace('signup.html');
+  ClubAuth.logout();
 });
 
 function getUserPreferences() {
