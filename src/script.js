@@ -92,38 +92,39 @@ function displayClubs(list) {
   }
 
   list.forEach(club => {
-    const card = document.createElement('article');
+    const card = document.createElement('details');
     card.className = 'club-card';
+
+    const summary = document.createElement('summary');
+    summary.className = 'club-card-summary';
 
     const heading = document.createElement('h3');
     heading.textContent = club.name;
-    card.appendChild(heading);
+    summary.appendChild(heading);
 
     if (club.reasons?.length) {
       const matchInfo = document.createElement('p');
       matchInfo.className = 'match-reasons';
       matchInfo.textContent = `Matched: ${club.reasons.join(', ')}`;
-      card.appendChild(matchInfo);
+      summary.appendChild(matchInfo);
     }
 
     const setting = document.createElement('p');
     const settingLabel = document.createElement('strong');
     settingLabel.textContent = 'Setting: ';
     setting.append(settingLabel, club.setting || 'Various');
-    card.appendChild(setting);
+    summary.appendChild(setting);
 
     const activities = document.createElement('p');
     const activitiesLabel = document.createElement('strong');
     activitiesLabel.textContent = 'Activities: ';
     activities.append(activitiesLabel, (club.activities || []).join(', ') || 'Not specified');
-    card.appendChild(activities);
+    summary.appendChild(activities);
+    card.appendChild(summary);
 
     const details = clubDetails[club.name] || {};
-    const expansion = document.createElement('details');
+    const expansion = document.createElement('div');
     expansion.className = 'club-details';
-    const summary = document.createElement('summary');
-    summary.textContent = 'More club information';
-    expansion.appendChild(summary);
 
     appendClubDetail(expansion, 'What is it?', details.whatIsIt);
     appendClubDetail(expansion, 'Who is it for?', details.whoItsFor);
