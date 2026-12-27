@@ -1,0 +1,245 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background-color: #f4f6f9;
+  color: #1e293b;
+  line-height: 1.6;
+  padding: 2rem 1rem;
+}
+
+/* Main Centered Card */
+.container {
+  max-width: 720px;
+  margin: 0 auto;
+  background: #ffffff;
+  padding: 2rem;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+/* Headings & Links */
+h1 {
+  font-size: 2rem;
+  color: #0f3b7d;
+  margin-bottom: 0.4rem;
+}
+
+h2 {
+  font-size: 1.35rem;
+  color: #0f3b7d;
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid #e2e8f0;
+}
+
+a {
+  color: #1d4ed8;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.container > p {
+  margin-bottom: 1.5rem;
+  color: #475569;
+}
+
+.page-actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 0.5rem;
+}
+
+.logout-btn {
+  flex: 0 0 auto;
+  width: auto;
+  min-width: 0;
+  padding: 0.4rem 0.75rem;
+  font-size: 0.875rem;
+}
+
+/* Form Dropdowns */
+.form-group {
+  margin-bottom: 1.1rem;
+}
+
+label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.35rem;
+  color: #334155;
+}
+
+select {
+  width: 100%;
+  padding: 0.7rem 0.85rem;
+  font-size: 1rem;
+  border: 1px solid #cbd5e1;
+  background-color: #ffffff;
+  color: #1e293b;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+select:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+/* Buttons */
+.button-group {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+  flex-wrap: wrap;
+}
+
+button {
+  flex: 1;
+  min-width: 160px;
+  padding: 0.8rem 1.25rem;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  background-color: #0f3b7d;
+  color: #ffffff;
+  transition: background-color 0.2s, transform 0.1s;
+}
+
+button:hover {
+  background-color: #1d4ed8;
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+.secondary-btn {
+  background-color: #e2e8f0;
+  color: #1e293b;
+}
+
+.secondary-btn:hover {
+  background-color: #cbd5e1;
+}
+
+/* Club Results Grid & Cards */
+#results {
+  display: grid;
+  gap: 1rem;
+}
+
+.club-card {
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-left: 5px solid #0f3b7d;
+  padding: 1rem 1.25rem;
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+
+.club-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+.club-card h3 {
+  font-size: 1.2rem;
+  color: #0f172a;
+  margin-bottom: 0.35rem;
+}
+
+.club-card p {
+  font-size: 0.95rem;
+  color: #475569;
+  margin-bottom: 0.25rem;
+}
+
+.match-reasons {
+  color: #15803d !important;
+  font-weight: 600;
+  font-size: 0.9rem !important;
+  margin-bottom: 0.45rem !important;
+}
+
+/* Mobile Adjustments */
+@media (max-width: 500px) {
+  .container {
+    padding: 1.25rem;
+  }
+
+  h1 {
+    font-size: 1.65rem;
+  }
+
+  button {
+    width: 100%;
+  }
+}
+
+.feedback {
+  display: flex;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+}
+
+.feedback-btn {
+    flex: 0 0 52px;
+    width: 52px;
+    height: 52px;
+    min-width: 52px;
+    padding: 0;
+    border: 1px solid #ddd;
+    background: #fff;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.25s ease;
+}
+.feedback-btn:hover {
+    background: #f5f5f5;
+    transform: scale(1.08);
+}
+
+.feedback-btn.sparkle {
+    animation: sparkle 0.6s ease;
+}
+
+@keyframes sparkle {
+    0% {
+        transform: scale(0.4) rotate(-20deg);
+        opacity: 0;
+    }
+    35% {
+        transform: scale(1.4) rotate(10deg);
+        opacity: 1;
+    }
+    65% {
+        transform: scale(1) rotate(-5deg);
+    }
+    100% {
+        transform: scale(1) rotate(0deg);
+    }
+}
+.thumbs-up.active {
+    background: #e8f5e9;
+    border-color: #4caf50;
+}
+.thumbs-down.active {
+    background: #ffebee;
+    border-color: #f44336;
+}
+
+/* Thank you Avinesh Kumar from Medium for the inspiration for this feedback button! */

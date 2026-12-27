@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Login</title>
+  <style>
+    body { font-family: sans-serif; padding: 20px; }
+    .hidden { display: none; }
+    input { display: block; margin: 8px 0; padding: 6px; }
+    button { margin-right: 6px; padding: 6px 12px; }
+  </style>
+</head>
+<body>
+  <div id="auth-box">
+    <h2>Login or Sign Up</h2>
+    <input type="text" id="username" placeholder="Username (at least 3 characters)" minlength="3" required />
+    <input type="password" id="password" placeholder="Password (at least 8 characters)" minlength="8" required />
+    <button onclick="signUp()">Sign Up</button>
+    <button onclick="login()">Log In</button>
+    <p id="message"></p>
+  </div>
+
+  <div id="welcome-box" class="hidden">
+    <h2 id="welcome-text"></h2>
+    <p>Logged in!</p>
+    <button onclick="logout()">Log Out</button>
+  </div>
+
+  <script>
+    const currentUser = localStorage.getItem("loggedInUser");
+    if (currentUser) {
+      window.location.replace("index.html");
+    }
+
+    function signUp() {
+      const user = document.getElementById("username").value.trim();
+      const pass = document.getElementById("password").value;
+      const msg = document.getElementById("message");
+
+      if (!user || !pass) {
+        msg.textContent = "Please enter a username and password.";
+        return;
+      }
+
+      if (user.length < 3 || pass.length < 8) {
+        msg.textContent = "Username must be at least 3 characters and password at least 8 characters.";
+        return;
+      }
+
+      if (localStorage.getItem("user_" + user)) {
+        msg.textContent = "That username is already taken.";
+        return;
+      }
+
+      localStorage.setItem("user_" + user, pass);
+      localStorage.setItem("loggedInUser", user);
+      window.location.replace("index.html");
+    }
+
+    function login() {
+      const user = document.getElementById("username").value.trim();
+      const pass = document.getElementById("password").value;
+      const msg = document.getElementById("message");
+
+      const savedPass = localStorage.getItem("user_" + user);
+
+      if (savedPass && savedPass === pass) {
+        localStorage.setItem("loggedInUser", user);
+        window.location.replace("index.html");
+      } else {
+        msg.textContent = "Wrong username or password.";
+      }
+    }
+
+    function logout() {
+      localStorage.removeItem("loggedInUser");
+      document.getElementById("welcome-box").classList.add("hidden");
+      document.getElementById("auth-box").classList.remove("hidden");
+      document.getElementById("message").textContent = "Logged out.";
+    }
+
+    function showWelcome(user) {
+      document.getElementById("auth-box").classList.add("hidden");
+      document.getElementById("welcome-box").classList.remove("hidden");
+      document.getElementById("welcome-text").textContent = "Welcome, " + user + "!";
+    }
+  </script>
+</body>
+</html>
+
+<!-- Thank you Kenny Marks from the Medium for helping me create this -->
